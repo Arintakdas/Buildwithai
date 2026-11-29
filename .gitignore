@@ -1,8 +1,10 @@
-# Keep raw participant spreadsheets with PII and helper scripts out of git deployment
+# Keep raw participant spreadsheets, helper scripts, QR codes, and certificates out of git
 ABCparticipants.xlsx
 data.xlsx
 submit_buildwitai2k26.xlsx
 scripts/
+qr/
+certificates/
 
 # Python cache and virtual environments
 __pycache__/
