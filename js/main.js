@@ -342,7 +342,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const deptYear = [d.department, d.year].filter(Boolean).join(' - ');
         addDetailRow(details, 'Participant Name', d.name || '-', false);
-        addDetailRow(details, 'Certificate / Submission ID', certId || '-', false);
+        addDetailRow(details, 'Certificate Number', d.certificate_number || (certId.startsWith('ENTROPY-') ? certId : ''), false);
+        addDetailRow(details, 'Submission ID', d.submission_id || (certId.startsWith('ENT2603') ? certId : ''), false);
         addDetailRow(details, 'Roll Number', d.roll_number, false);
         addDetailRow(details, 'Department & Year', deptYear, false);
         addDetailRow(details, 'Phone Number', d.phone_masked, false);

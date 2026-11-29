@@ -44,6 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const resultEvent = document.getElementById('result-event');
   const resultIssueDate = document.getElementById('result-issue-date');
   const resultCertId = document.getElementById('result-cert-id');
+  const resultSubmissionId = document.getElementById('result-submission-id');
   const resultVerifyTime = document.getElementById('result-verify-time');
   const resultRoll = document.getElementById('result-roll');
   const resultPhone = document.getElementById('result-phone');
@@ -193,7 +194,10 @@ document.addEventListener('DOMContentLoaded', () => {
       if (resultRole) resultRole.textContent = d.role || '-';
       if (resultEvent) resultEvent.textContent = d.event || 'Build with AI: ABC';
       if (resultIssueDate) resultIssueDate.textContent = d.issue_date || '-';
-      if (resultCertId) resultCertId.textContent = normalizedId;
+      const certNumVal = d.certificate_number || (normalizedId.startsWith('ENTROPY-') ? normalizedId : '');
+      setOptionalRow('row-cert-id', resultCertId, certNumVal, false);
+      const subIdVal = d.submission_id || (normalizedId.startsWith('ENT2603') ? normalizedId : '');
+      setOptionalRow('row-submission-id', resultSubmissionId, subIdVal, false);
       if (resultVerifyTime) {
         resultVerifyTime.textContent = 'Verified on ' + formatTimestamp(new Date());
       }
