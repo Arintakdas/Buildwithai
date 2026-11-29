@@ -29,7 +29,13 @@ import { initNav } from '/js/nav.js';
 import { initLeaderboard } from '/js/leaderboard.js';
 import { initNoticeBoard } from '/js/notices.js';
 import { verifyCertificate } from '/js/data-loader.js';
-import { initProjectSubmission } from '/js/submit.js';
+
+// If a QR code opened /?id=...#verify, go directly to the verification page
+// so mobile scanners open the verified info card immediately with zero scrolling.
+const initialQrId = new URLSearchParams(window.location.search).get('id');
+if (initialQrId && initialQrId.trim().length > 0) {
+  window.location.replace('/verify/?id=' + encodeURIComponent(initialQrId.trim().toUpperCase()));
+}
 
 // ---------------------------------------------------------------------------
 // Helpers
@@ -609,13 +615,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
     });
-  });
-
-  // -----------------------------------------------------------------------
-  // 10. Project Submission form
-  // -----------------------------------------------------------------------
-  safeInit('Project Submission', () => {
-    initProjectSubmission();
   });
 
 }); // end DOMContentLoaded
