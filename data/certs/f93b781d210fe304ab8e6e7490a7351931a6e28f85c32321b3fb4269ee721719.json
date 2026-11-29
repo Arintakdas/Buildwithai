@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "CSE",
   "year": "1st",
+  "roll_number": "312650",
+  "phone_masked": "*******632",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "campus_saathi",
+  "category": "Campus Utility",
+  "project_description": "the project contains the student attendence , regular class routines , advance booking of foods from the canteen and also the class notes of each subjects .",
+  "git_url": "https://github.com/suvodipmahata3-hub/campus-sathi",
+  "live_url": "https://campus-saathi-gcett-serampore.netlify.app/"
 }

@@ -45,6 +45,39 @@ document.addEventListener('DOMContentLoaded', () => {
   const resultIssueDate = document.getElementById('result-issue-date');
   const resultCertId = document.getElementById('result-cert-id');
   const resultVerifyTime = document.getElementById('result-verify-time');
+  const resultRoll = document.getElementById('result-roll');
+  const resultPhone = document.getElementById('result-phone');
+  const resultProjectTitle = document.getElementById('result-project-title');
+  const resultCategory = document.getElementById('result-category');
+  const resultProjectDesc = document.getElementById('result-project-desc');
+  const resultGitUrl = document.getElementById('result-git-url');
+  const resultLiveUrl = document.getElementById('result-live-url');
+
+  function setOptionalRow(rowId, valueEl, val, isLink) {
+    const row = document.getElementById(rowId);
+    if (!row || !valueEl) return;
+    if (!val) {
+      row.setAttribute('hidden', '');
+      return;
+    }
+    if (isLink) {
+      try {
+        const u = new URL(val);
+        if (u.protocol !== 'https:' && u.protocol !== 'http:') {
+          row.setAttribute('hidden', '');
+          return;
+        }
+        valueEl.href = val;
+        valueEl.textContent = val;
+      } catch (_e) {
+        row.setAttribute('hidden', '');
+        return;
+      }
+    } else {
+      valueEl.textContent = val;
+    }
+    row.removeAttribute('hidden');
+  }
 
   const copyLinkBtn = document.getElementById('copy-link-btn');
   const copyFeedback = document.getElementById('copy-feedback');
@@ -164,6 +197,13 @@ document.addEventListener('DOMContentLoaded', () => {
       if (resultVerifyTime) {
         resultVerifyTime.textContent = 'Verified on ' + formatTimestamp(new Date());
       }
+      setOptionalRow('row-roll', resultRoll, d.roll_number, false);
+      setOptionalRow('row-phone', resultPhone, d.phone_masked, false);
+      setOptionalRow('row-project-title', resultProjectTitle, d.project_title, false);
+      setOptionalRow('row-category', resultCategory, d.category, false);
+      setOptionalRow('row-project-desc', resultProjectDesc, d.project_description, false);
+      setOptionalRow('row-git-url', resultGitUrl, d.git_url, true);
+      setOptionalRow('row-live-url', resultLiveUrl, d.live_url, true);
 
       showState(successEl);
       if (badgeController) {

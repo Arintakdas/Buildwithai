@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "CSE",
   "year": "2nd",
+  "roll_number": "11000125058",
+  "phone_masked": "*******907",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "Echomap",
+  "category": "Education",
+  "project_description": "Every place has its own story.",
+  "git_url": "https://github.com/Subhasis-07/Echo-map.git",
+  "live_url": ""
 }

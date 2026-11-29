@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "IT",
   "year": "1st",
+  "roll_number": "212620",
+  "phone_masked": "*******635",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "RoomEase",
+  "category": "Campus Utility",
+  "project_description": "RoomEase is a smart shared-living management platform designed for students living in hostels, PGs, and shared rooms. It helps roommates manage daily chores, split expenses, maintain shared grocery lists, track food supplies, and coordinate shared resources in one place. Its goal is to make shared living more organised, convenient, and conflict-free.",
+  "git_url": "https://github.com/gauravdasindian-oss/RoomEase",
+  "live_url": "https://roomease-otma.onrender.com/"
 }

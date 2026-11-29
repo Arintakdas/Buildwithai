@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "CSE",
   "year": "2nd",
+  "roll_number": "11000125032",
+  "phone_masked": "*******847",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "Smart College Timetable Finder",
+  "category": "Education",
+  "project_description": "In our college, students faces difficulties in finding their daily timetable through documents. so I created a digital version of class routine, now we can find our timetable by just one click.",
+  "git_url": "https://github.com/sk0262276-web/Smart-Timetable-Finder",
+  "live_url": "https://smart-college-timetable-finder.ai.studio"
 }

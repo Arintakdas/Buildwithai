@@ -1,0 +1,17 @@
+{
+  "name": "Diptadip Halder",
+  "college": "GCETTS",
+  "department": "IT - 1st year",
+  "year": "",
+  "roll_number": "212619",
+  "phone_masked": "*******442",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "Campus_Mate",
+  "category": "Education",
+  "project_description": "Campus_Mate is an integrated web-based platform that simplifies academic management, student collaboration, event tracking, and campus communication through Study Mate, Study Circle, Event Countdown, and Digital Notice Board.",
+  "git_url": "https://github.com/diptadiphalder25-bit/Campus_Mate",
+  "live_url": "https://joyful-croissant-cc5002.netlify.app/"
+}

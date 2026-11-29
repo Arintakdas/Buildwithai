@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "IT",
   "year": "1st",
+  "roll_number": "212608",
+  "phone_masked": "*******063",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "SummrHome",
+  "category": "Campus Utility",
+  "project_description": "SummrHome is a hyperlocal PG finder, roommate matcher, and student-to-student essentials marketplace for college towns, featuring GPS area detection, role-based dashboards (Student, PG Owner, Guardian), and profile-verified bookings.",
+  "git_url": "https://github.com/ssimnf/SummrHome",
+  "live_url": "https://summrhome.netlify.app"
 }

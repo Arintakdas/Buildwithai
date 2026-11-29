@@ -1,0 +1,17 @@
+{
+  "name": "Ankit Dey",
+  "college": "GCETTS",
+  "department": "IT & 1st year",
+  "year": "",
+  "roll_number": "212605",
+  "phone_masked": "*******854",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "Kom-Khoroch",
+  "category": "Open Innovation",
+  "project_description": "Kom-Khoroch is an AI-assisted, budget-friendly route planner designed for Kolkata commuters. It compares local trains, metro, buses, shared autos, ferries, and cabs to recommend the cheapest, fastest, and smartest travel options. It helps users make informed travel decisions, reduce transportation expenses, and promote sustainable public transportation.",
+  "git_url": "https://github.com/ankitdey-cyber/kom-khoroch",
+  "live_url": "https://kom-khoroch-ankit.vercel.app/"
+}

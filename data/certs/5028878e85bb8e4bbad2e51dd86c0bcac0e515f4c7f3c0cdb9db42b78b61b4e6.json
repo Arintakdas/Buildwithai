@@ -1,0 +1,17 @@
+{
+  "name": "Archisman Das",
+  "college": "GCETTS",
+  "department": "1st Year, Information Technology",
+  "year": "",
+  "roll_number": "",
+  "phone_masked": "*******868",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "Where is my trip",
+  "category": "Open Innovation",
+  "project_description": "Where Is My Trip: West Bengal Edition is a free travel planner for West Bengal. You enter your departure city, destination, dates, budget, travel style and who's traveling, and it builds a full trip guide in one tap.\n\nThe guide includes:\n\n• A day-by-day itinerary with budget estimates in ₹\n• Transit and stay options\n• An interactive map with live weather\n• Food, landmarks and etiquette tips",
+  "git_url": "https://github.com/archismandas2007ttties007/WHERE-IS-MY-TRIP-WEST-BENGAL-EDITION",
+  "live_url": "https://where-is-my-trip-west-bengal-edition.ai.studio"
+}

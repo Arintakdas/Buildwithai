@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "CSE",
   "year": "2nd",
+  "roll_number": "11000125030",
+  "phone_masked": "*******117",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "আবর্তন",
+  "category": "Campus Utility",
+  "project_description": "আবর্তন (Abartan) is a mobile-first, Gemini AI-powered college canteen pre-ordering platform that lets students plan meals, book break slots, and pay online for instant QR ticket pickup—eliminating counter crowds and kitchen rush.",
+  "git_url": "https://github.com/OmTrinetra/-",
+  "live_url": "https://abartan-gcetts-canteen-ivzyhfdnw-roy-b626.vercel.app/"
 }

@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "CSE",
   "year": "2nd",
+  "roll_number": "11000125024",
+  "phone_masked": "*******948",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "PitchCraftAi",
+  "category": "Education",
+  "project_description": "PitchCraft AI helps students turn rough project ideas into professional, judge-ready pitches.\nIt generates a 30-second pitch, Problem–Solution–Significance, a four-slide outline, and evaluator Q&A.\nIt is built using HTML, CSS, JavaScript, and Vite, with GitHub for code management and Vercel for deployment.\nIt works directly in the browser without requiring AI APIs, API keys, or paid AI services.",
+  "git_url": "https://github.com/Anindya2004-bit/pitchaivit",
+  "live_url": "https://pitchaivit.vercel.app"
 }

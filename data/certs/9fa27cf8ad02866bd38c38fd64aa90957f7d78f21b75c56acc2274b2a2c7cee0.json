@@ -1,0 +1,17 @@
+{
+  "name": "Arunava Roy",
+  "college": "GCETTS",
+  "department": "IT-2nd Year",
+  "year": "",
+  "roll_number": "",
+  "phone_masked": "*******490",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "Syllabus2sprint",
+  "category": "Education",
+  "project_description": "Syllabus2Sprint is an AI-powered exam prep web app that turns dense university syllabus PDFs into a prioritized 5-day study roadmap and interactive flashcards in seconds.",
+  "git_url": "https://github.com/royarunava95-del/Syllabus2sprint.git",
+  "live_url": ""
+}

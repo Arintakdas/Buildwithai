@@ -1,0 +1,17 @@
+{
+  "name": "Anubhav Mondal",
+  "college": "GCETTS",
+  "department": "CSE - 2nd Year",
+  "year": "",
+  "roll_number": "11000125012",
+  "phone_masked": "*******132",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "Nivara",
+  "category": "Open Innovation",
+  "project_description": "Nivara is an interactive flood-impact simulator that helps communities visualise rainfall risks, identify potentially affected areas, and make informed preparedness decisions.",
+  "git_url": "https://github.com/Anubhav-Mondal/Nivara",
+  "live_url": "https://nivara-puce.vercel.app/"
+}

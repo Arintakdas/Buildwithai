@@ -1,0 +1,17 @@
+{
+  "name": "Promit Chakraborty",
+  "college": "GCETTS",
+  "department": "IT-2nd Year",
+  "year": "",
+  "roll_number": "11000225015",
+  "phone_masked": "*******617",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "Scholarly-Scholarship Finder and Tracker",
+  "category": "Education",
+  "project_description": "Scholarly is a scholarship finder for students where it shows the scholarships the student is eligible for according to their profile.I have used Google stitch for the UI design and antigravity ide to code.",
+  "git_url": "https://github.com/promit48/scholarly",
+  "live_url": "https://scholarly-two-wine.vercel.app/"
+}

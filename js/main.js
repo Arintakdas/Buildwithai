@@ -255,15 +255,55 @@ document.addEventListener('DOMContentLoaded', () => {
      * innerHTML -- to prevent injection.
      *
      * @param {object} result  The object returned by verifyCertificate().
+     * @param {string} certId  The normalized certificate / submission ID.
      */
-    function showResult(result) {
+    function isSafeHttpUrl(val) {
+      try {
+        const u = new URL(val);
+        return u.protocol === 'https:' || u.protocol === 'http:';
+      } catch (_e) {
+        return false;
+      }
+    }
+
+    function addDetailRow(container, labelText, valueText, isLink) {
+      if (!valueText) {
+        return;
+      }
+      const row = document.createElement('div');
+      row.className = 'verify__card-row';
+
+      const label = document.createElement('span');
+      label.className = 'verify__card-label';
+      label.textContent = labelText;
+
+      const value = document.createElement('span');
+      value.className = 'verify__card-value';
+
+      if (isLink && isSafeHttpUrl(valueText)) {
+        const link = document.createElement('a');
+        link.href = valueText;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = valueText;
+        link.style.wordBreak = 'break-all';
+        value.appendChild(link);
+      } else {
+        value.textContent = valueText;
+      }
+
+      row.appendChild(label);
+      row.appendChild(value);
+      container.appendChild(row);
+    }
+
+    function showResult(result, certId) {
       clearResult();
 
-      const wrapper = document.createElement('span');
-      wrapper.style.display = 'inline-flex';
-      wrapper.style.alignItems = 'center';
-
       if (!result || !result.status) {
+        const wrapper = document.createElement('span');
+        wrapper.style.display = 'inline-flex';
+        wrapper.style.alignItems = 'center';
         const icon = createStatusIcon('error');
         const text = document.createElement('span');
         text.textContent = 'Could not verify. Try the full verification page.';
@@ -274,19 +314,58 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      switch (result.status) {
-        case 'verified': {
-          const icon = createStatusIcon('verified');
-          const text = document.createElement('span');
-          const participantName = result.data && result.data.name ? result.data.name : '';
-          const displayName = participantName ? ' -- ' + participantName : '';
-          text.textContent = 'Certificate verified' + displayName;
-          wrapper.appendChild(icon);
-          wrapper.appendChild(text);
-          verifyResult.classList.add('verify-result--verified');
-          break;
-        }
+      if (result.status === 'verified' && result.data) {
+        const d = result.data;
+        const card = document.createElement('div');
+        card.className = 'verify__card verify__card--verified active';
+        card.style.textAlign = 'left';
+        card.style.maxWidth = '680px';
+        card.style.margin = '1.25rem auto 0';
 
+        const header = document.createElement('div');
+        header.style.display = 'flex';
+        header.style.alignItems = 'center';
+        header.style.gap = '0.6rem';
+        header.style.marginBottom = '1rem';
+
+        const icon = createStatusIcon('verified');
+        const title = document.createElement('h3');
+        title.className = 'verify__card-title';
+        title.style.margin = '0';
+        title.textContent = 'This certificate is authentic';
+        header.appendChild(icon);
+        header.appendChild(title);
+        card.appendChild(header);
+
+        const details = document.createElement('div');
+        details.className = 'verify__card-details';
+
+        const deptYear = [d.department, d.year].filter(Boolean).join(' - ');
+        addDetailRow(details, 'Participant Name', d.name || '-', false);
+        addDetailRow(details, 'Certificate / Submission ID', certId || '-', false);
+        addDetailRow(details, 'Roll Number', d.roll_number, false);
+        addDetailRow(details, 'Department & Year', deptYear, false);
+        addDetailRow(details, 'Phone Number', d.phone_masked, false);
+        addDetailRow(details, 'College', d.college || 'GCETTS', false);
+        addDetailRow(details, 'Event', d.event || 'Build with AI: ABC', false);
+        addDetailRow(details, 'Issue Date', d.issue_date, false);
+        addDetailRow(details, 'Project Title', d.project_title, false);
+        addDetailRow(details, 'Category', d.category, false);
+        addDetailRow(details, 'Project Description', d.project_description, false);
+        addDetailRow(details, 'Git Repository', d.git_url, true);
+        addDetailRow(details, 'Deployed Website', d.live_url, true);
+
+        card.appendChild(details);
+        verifyResult.classList.add('verify-result--verified');
+        verifyResult.appendChild(card);
+        return;
+      }
+
+      const wrapper = document.createElement('span');
+      wrapper.style.display = 'inline-flex';
+      wrapper.style.alignItems = 'center';
+
+      switch (result.status) {
         case 'not_found': {
           const icon = createStatusIcon('not_found');
           const text = document.createElement('span');
@@ -325,7 +404,7 @@ document.addEventListener('DOMContentLoaded', () => {
      * Handle the verify action triggered by button click or Enter key.
      */
     async function handleVerify() {
-      const id = verifyInput.value.trim();
+      const id = verifyInput.value.trim().toUpperCase();
 
       if (!id) {
         clearResult();
@@ -336,6 +415,8 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
+      verifyInput.value = id;
+
       // Show a brief loading state
       clearResult();
       const loading = document.createElement('span');
@@ -344,10 +425,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
       try {
         const result = await verifyCertificate(id);
-        showResult(result);
+        showResult(result, id);
       } catch (err) {
         console.error('[main.js] Certificate verification error:', err);
-        showResult(null);
+        showResult(null, id);
       }
     }
 
@@ -361,6 +442,19 @@ document.addEventListener('DOMContentLoaded', () => {
         handleVerify();
       }
     });
+
+    // If ?id=... is present in the URL (e.g. from scanning a QR code),
+    // automatically place the certificate number into the verify input box
+    // and scroll to the #verify section so the user can click Verify.
+    const urlParams = new URLSearchParams(window.location.search);
+    const qrId = urlParams.get('id');
+    if (qrId && qrId.trim().length > 0) {
+      verifyInput.value = qrId.trim().toUpperCase();
+      const verifySection = document.getElementById('verify');
+      if (verifySection) {
+        verifySection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
   });
 
   // -----------------------------------------------------------------------

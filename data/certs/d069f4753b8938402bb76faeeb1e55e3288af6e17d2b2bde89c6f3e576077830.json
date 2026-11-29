@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "CSE",
   "year": "2nd",
+  "roll_number": "LATERAL 000000000",
+  "phone_masked": "*******866",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "CampusFind-Gcetts",
+  "category": "Campus Utility",
+  "project_description": "CampusFind GCETTS is a student-verified Lost & Found platform built for Government College of Engineering & Textile Technology, Serampore. Students sign in—locking every listing to a verified identity so only the original poster can edit or delete items, preventing campus spam and misuse.",
+  "git_url": "https://github.com/trisha204/CampusFind-Gcetts",
+  "live_url": "https://trisha204.github.io/CampusFind-Gcetts/"
 }

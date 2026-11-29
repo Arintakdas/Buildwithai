@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "IT",
   "year": "1st",
+  "roll_number": "212612",
+  "phone_masked": "*******229",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "ServHub",
+  "category": "Productivity",
+  "project_description": "Gemini, ChatGPT, VS code Co-pilot, Windows co-pilot.",
+  "git_url": "https://github.com/The-Ultima/ServHub",
+  "live_url": "https://servhub12.netlify.app"
 }

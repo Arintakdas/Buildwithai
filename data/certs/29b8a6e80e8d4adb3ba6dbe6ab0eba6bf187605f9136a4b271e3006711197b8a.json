@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "CSE",
   "year": "1st",
+  "roll_number": "312627",
+  "phone_masked": "*******703",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "Soza",
+  "category": "Healthcare",
+  "project_description": "A step tracking app that counts and records daily steps",
+  "git_url": "https://github.com/hereyouaresabana/soza-steptracking.git",
+  "live_url": ""
 }

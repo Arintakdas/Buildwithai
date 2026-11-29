@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "IT",
   "year": "2nd",
+  "roll_number": "11000225055",
+  "phone_masked": "*******603",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "Fridge Rescue",
+  "category": "Sustainability",
+  "project_description": "FridgeRescue is an AI-powered smart pantry management platform built using PHP, MySQL, and Google Gemini 2.5 Flash. It uses AI-based image recognition to identify groceries, estimate expiration dates, and generate personalized recipes from available ingredients. The platform aims to minimize food waste while helping users save money and promote sustainable living.",
+  "git_url": "https://github.com/sinha190avi/fridgeRescue.git",
+  "live_url": "https://fridgerescue.ifree.page/"
 }

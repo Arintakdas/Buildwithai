@@ -1,0 +1,17 @@
+{
+  "name": "Hardik Chakraborty",
+  "college": "GCETTS",
+  "department": "CSE - 2nd Year",
+  "year": "",
+  "roll_number": "11000125014",
+  "phone_masked": "*******828",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "GoldenHour: India's Live Community First-Response & Blood Link Mesh",
+  "category": "Healthcare",
+  "project_description": "GoldenHour is India's live community first-response and blood-link platform that closes the gap between an emergency and professional help. India recorded 4,80,583 road accidents and 1,72,890 deaths in 2023 (MoRTH), about one life lost every three minutes, and many of these deaths occur before an ambulance arrives.\n\nWith one tap, GoldenHour locks the user's GPS, runs a 15-second smart triage (4 ye",
+  "git_url": "https://github.com/Hardik-India/GoldenHour",
+  "live_url": "https://frontend-eight-pearl-57.vercel.app/"
+}

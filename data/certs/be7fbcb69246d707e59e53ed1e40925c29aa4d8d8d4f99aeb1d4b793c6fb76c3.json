@@ -1,0 +1,17 @@
+{
+  "name": "Himadri Kundu",
+  "college": "GCETTS",
+  "department": "CSE - 2nd Year",
+  "year": "",
+  "roll_number": "11000125015",
+  "phone_masked": "*******286",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "GreenPulse: AI-Powered Environmental Intelligence and Pollution Monitoring System",
+  "category": "Healthcare",
+  "project_description": "GreenPulse is an AI-powered environmental platform that helps communities monitor pollution, report environmental issues, visualize pollution hotspots, and track environmental health through interactive maps and EcoScores. It promotes community participation and smarter action toward a cleaner, greener future",
+  "git_url": "https://github.com/Himadri-Kundu-07/greenpulse.git",
+  "live_url": ""
+}

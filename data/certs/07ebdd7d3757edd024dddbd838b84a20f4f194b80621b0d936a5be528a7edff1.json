@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "CSE",
   "year": "1st",
+  "roll_number": "312625",
+  "phone_masked": "*******920",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "FOCUSS",
+  "category": "Education",
+  "project_description": "My app blocks distracting and unproductive apps and helps users to focus on their work/study schedule",
+  "git_url": "https://github.com/Officialffeditz/Ff",
+  "live_url": "https://ai.studio/apps/5b271688-f6f5-4ac0-af15-100252098f13?fullscreenApplet=true"
 }

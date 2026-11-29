@@ -1,0 +1,17 @@
+{
+  "name": "ULHAS MONDAL",
+  "college": "GCETTS",
+  "department": "CSE - 1ST YEAR",
+  "year": "",
+  "roll_number": "312654",
+  "phone_masked": "",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "GATEASY BY ULHAS MONDAL",
+  "category": "Education",
+  "project_description": "GATEasy is a web application built for students preparing for the GATE exam in Computer Science (CSE) and Data Analytics (DA). Its goal is simple: take away the tension of deciding what to study and when to study it, in a clean, distraction-free environment.\n\nThe problem. GATE preparation material is scattered across YouTube playlists, PDFs, notes and test series. Students lose valuable time choos",
+  "git_url": "https://github.com/ulhas300/GATEEASY-BY-ULHAS-MONDAL",
+  "live_url": "https://gateasy-by-ulhas-mondal.ai.studio/"
+}

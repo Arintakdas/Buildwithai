@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "CSE",
   "year": "2nd",
+  "roll_number": "11000125028",
+  "phone_masked": "*******949",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "Auryx - Smart Personal Finance and Budgeting",
+  "category": "Productivity",
+  "project_description": "Auryx is an AI-powered personal finance platform designed to help users track expenses, manage budgets, set savings goals, and gain personalized financial insights. Built with UI design support from Google Stitch, AI development and prototyping using Google AI Studio, and powered by Gemini, Auryx makes personal money management smarter and more accessible.",
+  "git_url": "https://github.com/riddhismita06-cloud/Auryx",
+  "live_url": "https://auryx-2uwb.onrender.com/"
 }

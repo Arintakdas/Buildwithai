@@ -1,0 +1,17 @@
+{
+  "name": "Manisha Dubey",
+  "college": "GCETTS",
+  "department": "Information Technology 1st year",
+  "year": "",
+  "roll_number": "212627",
+  "phone_masked": "*******738",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "Sympto Sense",
+  "category": "Healthcare",
+  "project_description": "SymptoSense is an AI-powered healthcare platform that helps users analyse symptoms, understand potential health conditions, and receive personalised health insights. It aims to make preliminary health guidance more accessible through intelligent AI-driven analysis, supporting early awareness and informed healthcare decisions.",
+  "git_url": "https://github.com/ankitdey-cyber/SymtoSense",
+  "live_url": "https://symptosense.ai.studio"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Debyendu Dolui",
+  "college": "GCETTS",
+  "department": "IT - 2nd Year",
+  "year": "",
+  "roll_number": "11000225043",
+  "phone_masked": "*******014",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "Road crush detector - ROADGURD",
+  "category": "Healthcare",
+  "project_description": "An AI-powered road safety application designed to analyze traffic video and support accident detection. It uses YOLO-based object detection, with plans to add vehicle tracking, collision verification, location data, and alerts.",
+  "git_url": "https://github.com/Debyendu2006/road-accident-detector",
+  "live_url": "https://roadguard-sos.ai.studio/"
+}

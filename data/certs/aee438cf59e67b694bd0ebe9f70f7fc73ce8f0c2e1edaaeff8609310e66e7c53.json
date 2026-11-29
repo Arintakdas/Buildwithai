@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "CSE",
   "year": "2nd",
+  "roll_number": "11000125044",
+  "phone_masked": "*******720",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "Campus Guide",
+  "category": "Campus Utility",
+  "project_description": "CampusGuide is a community-driven web platform that helps college students discover, review, and rank essential local places—including affordable bookstores, stationery store , nearby hospitals etc. Students can add locations along with their specific purpose (such as College Street, Kolkata for cheap books), post peer reviews, and upvote or downvote entries so the reliable spots rank at the top.",
+  "git_url": "https://github.com/Anurag-Kumar-1026/first.git",
+  "live_url": "https://campusguide-1.ai.studio"
 }

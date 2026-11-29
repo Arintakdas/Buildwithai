@@ -1,0 +1,17 @@
+{
+  "name": "Sourav Das",
+  "college": "GCETTS",
+  "department": "CSE-1st year",
+  "year": "",
+  "roll_number": "312640",
+  "phone_masked": "*******962",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "Skillmap",
+  "category": "Education",
+  "project_description": "SkillMap AI is a test-verified career readiness and talent-matching platform that replaces inflated, self-claimed resume skills with objective, role-benchmarked proof. Users select a target job or internship role—or paste a raw job description—and complete an automated, role-tailored capability assessment that directly assigns verified skill scores (0%–100%) to their profile rather than relying on",
+  "git_url": "https://github.com/SDspeaks/SkillMap-ai",
+  "live_url": "https://skillmap-ai-662586093803.asia-southeast1.run.app"
+}

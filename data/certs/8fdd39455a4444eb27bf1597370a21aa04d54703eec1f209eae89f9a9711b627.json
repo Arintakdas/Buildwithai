@@ -1,0 +1,17 @@
+{
+  "name": "SK ANINDYASUNDAR",
+  "college": "GCETTS",
+  "department": "CSE- 2nd year",
+  "year": "",
+  "roll_number": "11000125048",
+  "phone_masked": "*******440",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "SAATHI",
+  "category": "Open Innovation",
+  "project_description": "SAATHI is a women-centric safety and emergency assistance web application designed to help women during unsafe or threatening situations.It provides an SOS emergency dashboard, countdown mechanism, and management of up to three trusted emergency contacts.It uses GPS-based location access to generate Google Maps links and provides phone, SMS, and WhatsApp communication options.(next.js,gemini etc)",
+  "git_url": "https://github.com/Anindya2004-bit/saathiultimate",
+  "live_url": "https://saathiultimate.vercel.app"
+}

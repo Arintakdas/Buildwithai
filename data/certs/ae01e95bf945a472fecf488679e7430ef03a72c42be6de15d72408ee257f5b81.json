@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "CSE",
   "year": "2nd",
+  "roll_number": "11000125018",
+  "phone_masked": "*******505",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "AI Coach",
+  "category": "Education",
+  "project_description": "Many high school students (Grades 9–12), college undergraduates, and competitive exam aspirants—especially outside major metro hubs—lack affordable, trustworthy career counselling and structured exam preparation. They often rely on unverified advice, do not know which skills they are actually missing for a target career, struggle to balance multi-subject syllabi under timed exam conditions, and ca",
+  "git_url": "https://github.com/repos",
+  "live_url": "https://gdg-coach.onrender.com"
 }

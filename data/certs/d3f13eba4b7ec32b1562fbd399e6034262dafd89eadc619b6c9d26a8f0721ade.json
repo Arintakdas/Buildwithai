@@ -1,0 +1,17 @@
+{
+  "name": "Sohan Sengupta",
+  "college": "GCETTS",
+  "department": "Textile Technology 1st year",
+  "year": "",
+  "roll_number": "112645",
+  "phone_masked": "*******437",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "Label Lens",
+  "category": "Healthcare",
+  "project_description": "LabelLens is an AI-powered nutrition platform that scans food labels, analyses meals, and generates personalised and diabetes-friendly diet plans. It uses Google Gemini API, Google AI Studio, Google Stitch and Antigravity, alongside React, TypeScript, Node.js and Express.",
+  "git_url": "https://github.com/Sceemer-cell/labellens1",
+  "live_url": "https://labellens-1.ai.studio/"
+}

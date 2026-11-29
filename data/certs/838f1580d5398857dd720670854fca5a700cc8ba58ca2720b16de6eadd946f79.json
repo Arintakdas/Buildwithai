@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "CSE",
   "year": "1st",
+  "roll_number": "",
+  "phone_masked": "*******417",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "",
+  "category": "",
+  "project_description": "",
+  "git_url": "",
+  "live_url": ""
 }

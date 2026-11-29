@@ -3,8 +3,15 @@
   "college": "GCETTS",
   "department": "IT",
   "year": "2nd",
+  "roll_number": "11000225012",
+  "phone_masked": "*******393",
   "role": "Participant",
   "event": "Build with AI: ABC",
   "issue_date": "2026-11-28",
-  "status": "valid"
+  "status": "valid",
+  "project_title": "Makaut Nexus - 3D",
+  "category": "Education",
+  "project_description": "MAKAUT NEXUS 3D is an interactive 3D academic OS and placement trainer built with Gemini, Three.js, and Firebase for B.Tech IT students. It turns core engineering subjects and uploaded exam question photos into playable 3D labs, coaches student-written DSA code line-by-line from plain English or voice, and syncs progress with Student/Mentor/Admin cloud roles while working instantly in Guest mode.",
+  "git_url": "https://github.com/RaiRoyChowdhury/Makaut-Nexus-3D",
+  "live_url": "https://makaut-nexus-3d.onrender.com"
 }

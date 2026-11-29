@@ -1,6 +1,7 @@
 # Keep raw participant spreadsheets with PII and helper scripts out of git deployment
 ABCparticipants.xlsx
 data.xlsx
+submit_buildwitai2k26.xlsx
 scripts/
 
 # Python cache and virtual environments
