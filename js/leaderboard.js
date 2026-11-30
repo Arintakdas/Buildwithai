@@ -120,7 +120,7 @@ function renderPodium(container, topThree) {
   // Display order on the podium: 2nd, 1st, 3rd (visually, 1st is center).
   const displayOrder = [1, 0, 2];
   const placeLabels = ['1st', '2nd', '3rd'];
-  const placeClasses = ['podium-first', 'podium-second', 'podium-third'];
+  const placeClasses = ['podium__block--1', 'podium__block--2', 'podium__block--3'];
 
   displayOrder.forEach(function(dataIndex) {
     if (dataIndex >= topThree.length) {
@@ -129,12 +129,12 @@ function renderPodium(container, topThree) {
 
     const entry = topThree[dataIndex];
     const card = document.createElement('div');
-    card.className = 'podium-card ' + placeClasses[dataIndex];
+    card.className = 'podium__block ' + placeClasses[dataIndex];
     card.setAttribute('role', 'listitem');
 
     // Place badge
     const badge = document.createElement('span');
-    badge.className = 'podium-place';
+    badge.className = 'podium__rank';
     badge.textContent = placeLabels[dataIndex];
     card.appendChild(badge);
 
@@ -143,20 +143,24 @@ function renderPodium(container, topThree) {
 
     // Name
     const nameEl = document.createElement('h3');
-    nameEl.className = 'podium-name';
-    nameEl.textContent = entry.name || entry.team || 'Unknown';
+    nameEl.className = 'podium__name';
+    nameEl.textContent = entry.name || entry.name_or_team || entry.team || 'Unknown';
     card.appendChild(nameEl);
 
     // Project
     const projectEl = document.createElement('p');
-    projectEl.className = 'podium-project';
-    projectEl.textContent = entry.project || '';
+    projectEl.className = 'podium__project';
+    projectEl.textContent = entry.project || entry.project_title || '';
     card.appendChild(projectEl);
 
-    // Points
+    // Points / Prize
     const pointsEl = document.createElement('span');
-    pointsEl.className = 'podium-points';
-    pointsEl.textContent = (entry.points != null ? entry.points : '--') + ' pts';
+    pointsEl.className = 'podium__score';
+    if (entry.points != null && entry.points !== '-' && entry.points !== '') {
+      pointsEl.textContent = entry.points + ' pts';
+    } else {
+      pointsEl.textContent = entry.prize || '';
+    }
     card.appendChild(pointsEl);
 
     podium.appendChild(card);
@@ -181,7 +185,7 @@ function renderPodium(container, topThree) {
  */
 function createSearchInput(onInput) {
   const wrapper = document.createElement('div');
-  wrapper.className = 'leaderboard-search';
+  wrapper.className = 'leaderboard__search';
 
   const label = document.createElement('label');
   label.setAttribute('for', 'lb-search');
@@ -192,7 +196,7 @@ function createSearchInput(onInput) {
   const input = document.createElement('input');
   input.type = 'search';
   input.id = 'lb-search';
-  input.className = 'leaderboard-search-input';
+  input.className = 'leaderboard__search-input';
   input.placeholder = 'Search by name or project...';
   input.setAttribute('autocomplete', 'off');
 
@@ -213,7 +217,7 @@ function createSearchInput(onInput) {
  */
 function createCategoryFilters(categories, onSelect) {
   const wrapper = document.createElement('div');
-  wrapper.className = 'leaderboard-filters';
+  wrapper.className = 'leaderboard__filters';
   wrapper.setAttribute('role', 'tablist');
   wrapper.setAttribute('aria-label', 'Filter by category');
 
@@ -221,23 +225,23 @@ function createCategoryFilters(categories, onSelect) {
 
   allCategories.forEach(function(cat) {
     var chip = document.createElement('button');
-    chip.className = 'filter-chip';
+    chip.className = 'leaderboard__filter-tab';
     chip.setAttribute('role', 'tab');
     chip.setAttribute('aria-selected', cat === 'All' ? 'true' : 'false');
     chip.textContent = cat;
 
     if (cat === 'All') {
-      chip.classList.add('filter-chip--active');
+      chip.classList.add('leaderboard__filter-tab--active');
     }
 
     chip.addEventListener('click', function() {
       // Deactivate all chips.
-      wrapper.querySelectorAll('.filter-chip').forEach(function(c) {
-        c.classList.remove('filter-chip--active');
+      wrapper.querySelectorAll('.leaderboard__filter-tab').forEach(function(c) {
+        c.classList.remove('leaderboard__filter-tab--active');
         c.setAttribute('aria-selected', 'false');
       });
       // Activate the clicked chip.
-      chip.classList.add('filter-chip--active');
+      chip.classList.add('leaderboard__filter-tab--active');
       chip.setAttribute('aria-selected', 'true');
 
       onSelect(cat === 'All' ? 'all' : cat);
@@ -259,9 +263,12 @@ function createCategoryFilters(categories, onSelect) {
  * @returns {{ table: HTMLElement, refreshRows: Function }}
  */
 function buildTable(data) {
+  const wrap = document.createElement('div');
+  wrap.className = 'leaderboard__table-wrap';
   const table = document.createElement('table');
-  table.className = 'leaderboard-table';
+  table.className = 'leaderboard__table';
   table.setAttribute('role', 'table');
+  wrap.appendChild(table);
 
   // Caption for accessibility.
   const caption = document.createElement('caption');
@@ -400,7 +407,7 @@ function buildTable(data) {
   // Initial render.
   refreshRows(data);
 
-  return { table: table, refreshRows: refreshRows };
+  return { table: wrap, refreshRows: refreshRows };
 }
 
 // -------------------------------------------------------------------------
@@ -528,6 +535,14 @@ export async function initLeaderboard(containerElement) {
     return;
   }
 
+  // Normalize field names (support both name_or_team/project_title and name/project)
+  data = data.map(function(entry) {
+    return Object.assign({}, entry, {
+      name: entry.name || entry.name_or_team || entry.team || 'Unknown',
+      project: entry.project || entry.project_title || ''
+    });
+  });
+
   // Sort by rank ascending (default).
   data.sort(function(a, b) {
     return (Number(a.rank) || 0) - (Number(b.rank) || 0);
@@ -539,7 +554,7 @@ export async function initLeaderboard(containerElement) {
 
   // ---- Controls wrapper (search + filters) ----
   var controlsWrapper = document.createElement('div');
-  controlsWrapper.className = 'leaderboard-controls';
+  controlsWrapper.className = 'leaderboard__controls';
 
   // Extract unique categories.
   var categorySet = new Set();

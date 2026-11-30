@@ -3161,3 +3161,65 @@ p {
   color: #FFFFFF;
   background: rgba(255, 255, 255, 0.1);
 }
+
+
+/* ==========================================================================
+   23. LEADERBOARD PODIUM PROJECT & MOBILE CARDS POLISH
+   ========================================================================== */
+
+.podium__project {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary, #5F6368);
+  margin: 0.25rem 0;
+  text-align: center;
+}
+
+.podium-trophy-icon {
+  margin-block: 0.35rem;
+  color: #FBBC04;
+}
+
+.leaderboard-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.leaderboard-card {
+  padding: 1.25rem;
+  border-radius: 16px;
+  background: var(--color-bg-primary, #FFFFFF);
+  border: 1px solid var(--color-border, #DADCE0);
+  box-shadow: var(--shadow-sm);
+}
+
+.card-rank {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: #E8F0FE;
+  color: #1967D2;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.card-name {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.card-detail {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.35rem 0;
+  border-top: 1px solid var(--color-border-light, #E8EAED);
+  font-size: 0.9rem;
+}
+
+.card-detail-label {
+  color: var(--color-text-secondary, #5F6368);
+  font-weight: 500;
+}
