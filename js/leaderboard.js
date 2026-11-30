@@ -25,8 +25,7 @@ const COLUMNS = [
   { key: 'name',     label: 'Name/Team', sortable: true },
   { key: 'project',  label: 'Project',   sortable: true },
   { key: 'category', label: 'Category',  sortable: true },
-  { key: 'prize',    label: 'Prize',     sortable: true },
-  { key: 'points',   label: 'Points',    sortable: true }
+  { key: 'prize',    label: 'Prize',     sortable: true }
 ];
 
 // -------------------------------------------------------------------------
@@ -460,8 +459,7 @@ function renderCards(container, data) {
     var details = [
       { label: 'Project',  value: entry.project },
       { label: 'Category', value: entry.category },
-      { label: 'Prize',    value: entry.prize },
-      { label: 'Points',   value: entry.points }
+      { label: 'Prize',    value: entry.prize }
     ];
 
     details.forEach(function(d) {
