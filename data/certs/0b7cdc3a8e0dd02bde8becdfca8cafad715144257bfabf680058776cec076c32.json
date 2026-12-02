@@ -1,0 +1,19 @@
+{
+  "name": "SUBRATA DAS",
+  "college": "GCETTS",
+  "department": "TT 1ST YEAR",
+  "year": "",
+  "certificate_number": "ENTROPY-2026-03-SD59R3P7",
+  "submission_id": "ENT260329",
+  "roll_number": "112653",
+  "phone_masked": "",
+  "role": "Participant",
+  "event": "Build with AI: ABC",
+  "issue_date": "2026-11-28",
+  "status": "valid",
+  "project_title": "Medilens",
+  "category": "Healthcare",
+  "project_description": "MediLens is an AI-powered healthcare assistance application that scans medicine labels, provides multilingual medicine information, and helps users locate nearby pharmacies. Powered by Google's Gemini AI, it also features an interactive pharmacist chat to make healthcare information more accessible and convenient.",
+  "git_url": "https://github.com/ankitdey-cyber/medilens1",
+  "live_url": ""
+}
